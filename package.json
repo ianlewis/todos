@@ -35,13 +35,13 @@
     "@ianlewis/todos-windows-arm64": "0.14.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
     "dictionary-en": "4.0.0",
     "eslint": "9.39.5",
     "eslint-plugin-github": "6.1.2",
     "eslint-plugin-prettier": "5.5.7",
-    "markdownlint-cli2": "0.24.1",
+    "markdownlint-cli2": "0.24.2",
     "prettier": "3.10.1",
     "renovate": "43.288.0",
     "textlint": "15.8.0",
